@@ -1,0 +1,45 @@
+name: Image quality or detection improvement
+description: Report grey frames, delay, missed detections, or false alerts using sanitized evidence
+title: "[Quality] "
+labels: ["quality", "help wanted"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请勿上传密码、Token、完整 RTSP 地址或私人监控录像。
+        Never upload passwords, tokens, full RTSP URLs, or private surveillance footage.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / 问题类型
+      options:
+        - Live preview / 实时预览
+        - Detection accuracy / 识别准确率
+        - NVR snapshot / 录像机截图
+        - NVR historical video / 历史录像
+        - Performance / 性能
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / 环境
+      description: OS, CPU/GPU, camera or NVR model, codec, resolution, FPS, bitrate, keyframe interval
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem and reproduction / 问题与复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result / 期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: metrics
+    attributes:
+      label: Sanitized logs or before/after metrics / 脱敏日志或对比数据

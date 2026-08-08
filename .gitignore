@@ -1,0 +1,9 @@
+.venv/
+data/
+models/*.pt
+__pycache__/
+*.log
+.DS_Store
+release/
+dist/
+windows/gpu.enabled

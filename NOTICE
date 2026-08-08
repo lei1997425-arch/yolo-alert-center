@@ -1,0 +1,9 @@
+YOLO Alert Center
+Copyright (C) 2026 YOLO Alert Center contributors
+
+This project uses Ultralytics YOLO. The Ultralytics open-source distribution
+and its models are licensed under GNU AGPL-3.0. See:
+https://github.com/ultralytics/ultralytics
+
+PyTorch, OpenCV, FFmpeg, Flask, Cryptography, and other dependencies retain
+their respective copyrights and licenses.

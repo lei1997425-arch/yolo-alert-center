@@ -1,0 +1,6 @@
+ultralytics
+opencv-python-headless
+flask
+cryptography
+psutil
+tzdata

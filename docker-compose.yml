@@ -1,0 +1,20 @@
+services:
+  yolo-alert:
+    build: .
+    container_name: yolo-alert-center
+    restart: unless-stopped
+    init: true
+    ports:
+      - "8878:8878"
+    volumes:
+      - ./data:/app/data
+    environment:
+      PORT: "8878"
+      TZ: "America/Santiago"
+    shm_size: "1gb"
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8878/"]
+      interval: 20s
+      timeout: 5s
+      start_period: 90s
+      retries: 5

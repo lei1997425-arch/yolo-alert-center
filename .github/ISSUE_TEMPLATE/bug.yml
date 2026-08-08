@@ -1,0 +1,24 @@
+name: Bug report / 错误报告
+description: Report a reproducible software problem
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include secrets or private camera footage. 请勿包含密码、Token 或私人监控画面。"
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment / 环境
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs / 脱敏日志
